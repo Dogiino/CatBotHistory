@@ -1,8 +1,10 @@
 [
     {
-        "Nombre":"Neon Genesis Evangelion"
+        "Nombre":"Neon Genesis Evangelion",
+        "url":"https://tioanime.com/uploads/portadas/460.jpg"
     },
     {
-        "Nombre":"Dark Gathering"
+        "Nombre":"Dark Gathering",
+        "url":"https://tioanime.com/uploads/portadas/3887.jpg"
     }
 ]
